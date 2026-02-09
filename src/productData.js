@@ -1,0 +1,81 @@
+const productData = [
+  {
+    id: 1,
+    name: "Çilek",
+    url: "https://apelasyon.com/images/images/Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+    price: 120,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 2,
+    name: "Muz",
+    url: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg",
+    price: 80,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 3,
+    name: "Elma",
+    url: "https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg",
+    price: 100,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 4,
+    name: "Portakal",
+    url: "https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg",
+    price: 90,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 5,
+    name: "Karpuz",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbVjAZnqY2DaI7ADfu8nMp72EHJLr4ri7pUA&s",
+    price: 150,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 6,
+    name: "Kiraz",
+    url: "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cherry_Stella444.jpg",
+    price: 110,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 7,
+    name: "Üzüm",
+    url: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg",
+    price: 120,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 8,
+    name: "Şeftali",
+    url: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg",
+    price: 140,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 9,
+    name: "Armut",
+    url: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg",
+    price: 85,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 10,
+    name: "Ananas",
+    url: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg",
+    price: 200,
+    yeniSezon : "Yeni Sezon",
+  },
+  {
+    id: 11,
+    name: "Avokado",
+    url: "https://productimages.hepsiburada.net/s/10/375-375/9223510753330.jpg",
+    price: 170,
+    yeniSezon : "Yeni Sezon",
+  },
+];
+
+export default productData;
